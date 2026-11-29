@@ -8,7 +8,7 @@ WORKSPACE = "{{config_root}}"
 OUT_DIR = "{{config_root}}/out"
 
 [tools]
-cosign = "3.1.5"
+cosign = "3.1.6"
 flux2 = "2.10.1"
 helm = "4.3.2"
 jq = "1.8.2"
