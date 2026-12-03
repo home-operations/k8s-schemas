@@ -10,4 +10,4 @@ directories:
           ref: v1.8.1
           skipInitSubmodules: true
         includePaths:
-          - controller/install/helm/agentgateway-crds/templates/*.yaml
+          - controller/install/helm/agentgateway-crds/files/crds/*.yaml
