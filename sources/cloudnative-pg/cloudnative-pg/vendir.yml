@@ -7,7 +7,7 @@ directories:
       - path: .
         git:
           url: https://github.com/cloudnative-pg/cloudnative-pg
-          ref: v1.30.2
+          ref: v1.31.0
           skipInitSubmodules: true
         includePaths:
           - config/crd/bases/*.yaml
