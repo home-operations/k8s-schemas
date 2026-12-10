@@ -24,7 +24,7 @@ directories:
       - path: .
         git:
           url: https://github.com/fluxcd/helm-controller
-          ref: v1.7.2
+          ref: v1.7.3
           skipInitSubmodules: true
         includePaths:
           - api/v2/groupversion_info.go
