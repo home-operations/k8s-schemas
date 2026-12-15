@@ -10,7 +10,6 @@ evidence:
   - \bDriftDetection(MetadataKey|DisabledValue)\b
   - GroupVersion = schema\.GroupVersion
   - \bIsDecryptionDisabled\b
-  - github\.com/fluxcd/pkg/ssa\s
 
 rules:
   - key: kustomize.toolkit.fluxcd.io/ssa
