@@ -9,8 +9,6 @@ helm-controller/api/v2/helmrelease_types.go
   // +kubebuilder:metadata:annotations="kustomize.toolkit.fluxcd.io/substitute=disabled"
 helm-controller/docs/spec/v2/helmreleases.md
   annotated with `helm.toolkit.fluxcd.io/driftDetection: disabled`. Using
-helm-controller/go.mod
-  github.com/fluxcd/pkg/ssa v0.83.0
 helm-controller/internal/action/diff.go
   jsondiff.ExclusionSelector{v2.DriftDetectionMetadataKey: v2.DriftDetectionDisabledValue},
 kustomize-controller/api/v1/groupversion_info.go
@@ -35,8 +33,6 @@ kustomize-controller/docs/spec/v1/kustomizations.md
   #### `kustomize.toolkit.fluxcd.io/prune`
   kustomize.toolkit.fluxcd.io/reconcile: disabled
   **Note:** When the `kustomize.toolkit.fluxcd.io/reconcile` annotation is set to
-kustomize-controller/go.mod
-  github.com/fluxcd/pkg/ssa v0.83.0
 kustomize-controller/internal/controller/kustomization_controller.go
   fmt.Sprintf("%s/reconcile", kustomizev1.GroupVersion.Group): kustomizev1.DisabledValue,
   fmt.Sprintf("%s/ssa", kustomizev1.GroupVersion.Group): kustomizev1.IgnoreValue,
