@@ -21,7 +21,7 @@ sd = "1.1.0"
 "aqua:sholdee/crd-schema-publisher" = "2026.1121.63640"
 uv = "0.13.15"
 vendir = "0.47.0"
-yq = "4.54.3"
+yq = "4.55.1"
 zizmor = "1.33.1"
 
 [tasks.build]
