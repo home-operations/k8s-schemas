@@ -7,7 +7,7 @@ directories:
       - path: .
         git:
           url: https://github.com/agabani/tor-operator
-          ref: v1.1.0
+          ref: v2.0.0
           skipInitSubmodules: true
         includePaths:
           - docs/custom_resource_definitions/*.yaml
