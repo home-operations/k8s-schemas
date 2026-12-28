@@ -7,7 +7,7 @@ directories:
       - path: .
         git:
           url: https://github.com/home-operations/tuppr
-          ref: 0.5.16
+          ref: 0.5.18
           skipInitSubmodules: true
         includePaths:
           - config/crd/bases/*.yaml
