@@ -10,7 +10,7 @@ directories:
       - path: .
         githubRelease:
           slug: controlplaneio-fluxcd/flux-operator
-          tag: v0.65.0
+          tag: v0.66.0
           assetNames:
             - install.yaml
           disableAutoChecksumValidation: true
