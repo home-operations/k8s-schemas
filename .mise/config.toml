@@ -22,7 +22,7 @@ sd = "1.1.0"
 uv = "0.14.0"
 vendir = "0.47.0"
 yq = "4.55.1"
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 
 [tasks.build]
 description = "Extract CRDs from one source (usage: mise run build <source-dir> <output-file>)"
